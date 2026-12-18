@@ -1,0 +1,5 @@
+Agent Instructions:
+1. Fetch chart data from the exam portal (requires session cookies / headless browser if automated).
+2. Parse the line/bar chart values for all 12 dates.
+3. Format as a JSON object: {"assignment": "...", "values": {"D01": val1, ...}}.
+4. Commit `report.json`, `README.md`, and `extract.txt` to GitHub and submit the permalink.
